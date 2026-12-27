@@ -218,12 +218,12 @@ export const Hero = () => {
 					<div className="flex gap-3">
 						{[
 							{
-								href: 'https://github.com',
+								href: 'https://github.com/Gillette10',
 								icon: <Github size={20} />,
 								label: 'GitHub',
 							},
 							{
-								href: 'https://linkedin.com',
+								href: 'https://www.linkedin.com/in/victor-gillette-aziabah-4b2006166/',
 								icon: <Linkedin size={20} />,
 								label: 'LinkedIn',
 							},
