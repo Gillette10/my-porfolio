@@ -14,7 +14,7 @@ const experiences = [
 		tag: 'Full-time',
 		responsibilities: [
 			"Developed 'Engagement Banking' app with React & TypeScript, reducing task completion time by 25%.",
-			'Engineered a nationwide account opening form, cutting customer onboarding time by 30%.',
+			'Engineered a nationwide account opening form, cutting customer onboarding time by 50%.',
 			'Built and maintained reusable component libraries with TypeScript & Tailwind CSS.',
 			'Collaborated on Node.js API integrations, optimizing data fetching and improving performance.',
 			'Enhanced accessibility features ensuring a seamless experience for all users.',
@@ -25,7 +25,7 @@ const experiences = [
 		shortName: 'SPURTX',
 		location: 'Remote',
 		role: 'Full Stack Developer',
-		period: 'Nov 2024 – Present',
+		period: 'Nov 2024 – Nov 2026',
 		color: 'cyan',
 		icon: Rocket,
 		tag: 'Part-time',
